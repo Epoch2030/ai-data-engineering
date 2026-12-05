@@ -1,5 +1,35 @@
-# ai-data-engineering
-Four-week preparation focused on Python, SQL, PySpark, Microsoft Fabric, Google Cloud, BigQuery and RAG.
+# AI & Data Engineering: Learning Log
+
+![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?logo=postgresql&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?logo=pandas&logoColor=white)
+![PySpark](https://img.shields.io/badge/PySpark-E25A1C?logo=apachespark&logoColor=white)
+![Microsoft Fabric](https://img.shields.io/badge/Microsoft%20Fabric-0078D4?logo=microsoft&logoColor=white)
+![BigQuery](https://img.shields.io/badge/BigQuery-669DF6?logo=googlebigquery&logoColor=white)
+![ChromaDB](https://img.shields.io/badge/ChromaDB-FF6F00)
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?logo=langchain&logoColor=white)
+
+**A four-week, day-by-day study plan from Python and SQL basics to cloud data platforms and retrieval-augmented generation (RAG), with code, notebooks and notes for each day.**
+
+## Roadmap
+
+| Week | Focus | Highlights |
+|---|---|---|
+| 1 | Python + SQL foundations | Student grade system, performance dashboard, sales analysis scripts |
+| 2 | Pandas and data analysis | Jupyter notebooks for cleaning, grouping and analysing data |
+| 3 | Microsoft Fabric and Google Cloud | Fabric Lakehouse (Files vs Tables, SQL analytics endpoint), a mini Lakehouse pipeline with PySpark, BigQuery SQL from basic to intermediate, Cloud Storage → BigQuery load flow |
+| 4 | Embeddings, vector search and RAG | Embedding basics, ChromaDB similarity search, RAG with LangChain, RAG over business documents |
+
+## Repository layout
+
+```text
+week-01-python-sql/   Python and SQL exercises (day-01, day-02, …)
+week2/                Pandas notebooks
+4_Haftalik_Staj_Hazirlik_Plani.pdf   Full four-week plan (Turkish)
+README.md             Daily notes (below)
+```
+
+> 🇹🇷 The daily notes below are written in Turkish and English as I went: what I learned each day, key concepts and the steps I followed.
 
 
 
